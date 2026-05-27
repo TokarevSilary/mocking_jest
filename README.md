@@ -1,0 +1,1 @@
+![CI/CD](https://github.com/TokarevSilary/mocking_jest/actions/workflows/ci.yml/badge.svg)
